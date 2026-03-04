@@ -1,0 +1,152 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon.eot?r1phju');
+  src:  url('../fonts/icomoon.eot?r1phju#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?r1phju') format('truetype'),
+    url('../fonts/icomoon.woff?r1phju') format('woff'),
+    url('../fonts/icomoon.svg?r1phju#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-home:before {
+  content: "\e900";
+}
+.icon-office:before {
+  content: "\e903";
+}
+.icon-leaf:before {
+  content: "\e9a4";
+}
+.icon-earth:before {
+  content: "\e9ca";
+}
+.icon-star-empty:before {
+  content: "\e9d7";
+}
+.icon-man:before {
+  content: "\e9dc";
+}
+.icon-woman:before {
+  content: "\e9dd";
+}
+
+
+div.head {
+  background-color: rgb(193, 250, 108);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.head span {
+  color: rgb(179, 5, 5);
+  font-size: 60px;
+}
+
+.head h1 {
+  font-size: 50px;
+  color: rgb(109, 104, 104);
+  margin: 0px;
+}
+
+.ejercicio8 .navigation {
+  display: flex;
+  background-color: rgb(63, 133, 63);
+  gap: 2px;
+  padding: 0px;
+  height: 25px;
+  align-items: center;
+}
+
+.ejercicio8 .navigation a {
+  color: white;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ejercicio8 .img {
+    background-image: url("../img/banner.jpg");
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.ejercicio8 {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ejercicio8 .amarilla {
+    background-color: rgb(236, 236, 145);
+    border: 3px solid rgb(112, 106, 19);
+    margin: 20px 0px;
+    padding: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.ejercicio8 .amarilla span {
+    color: rgb(112, 106, 19);
+    font-size: 40px;
+}
+
+.ejercicio8 .verde {
+    background-color: rgb(170, 240, 161);
+    border: 3px solid rgb(65, 129, 63);
+    margin: 20px 0px;
+    padding: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.ejercicio8 .verde span {
+    color: rgb(65, 129, 63);
+    font-size: 40px;
+}
+
+.ejercicio8 .azul {
+    background-color: rgb(161, 204, 240);
+    border: 3px solid rgb(4, 25, 148);
+    margin: 20px 0px;
+    padding: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.ejercicio8 .azul span {
+    color: rgb(64, 25, 148);
+    font-size: 40px;
+}
+
+main footer {
+    background-color: gray;
+    border-top: 10px solid rgb(73, 72, 72);
+    border-bottom: 10px solid rgb(73, 72, 72);
+}
+
+footer span {
+    color: white;
+}
+
+footer #person {
+    font-size: 80px;
+    color: black;
+}

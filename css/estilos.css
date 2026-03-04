@@ -1,0 +1,125 @@
+main {
+  width: 525px;
+  padding: 15px;
+}
+
+header > div {
+  background-color: black;
+  color: white;
+  padding: 2px 0px 2px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+nav div {
+  padding: 5px;
+}
+nav div a {
+  color: black;
+  text-decoration: none;
+}
+
+nav div:hover {
+  background-color: gray;
+}
+
+.ejercicio1 {  /* No hace falta cambiar el alineamiento porque por defecto sale a la izquierda */
+  display: flex;
+  background-color: lightgray;
+}
+
+.ejercicio2 {  
+  display: flex;
+  background-color: lightgray;
+  justify-content: center;
+}
+
+.ejercicio3 {  
+  display: flex;
+  background-color: lightgray;
+  justify-content: space-between;
+}
+
+.ejercicio4 {  
+  display: flex;
+  background-color: lightgray;
+  flex-direction: column;
+  width: 30%;
+}
+
+.title {
+  background-color: black;
+  margin-bottom: 20px;
+}
+
+.ejercicio5 {  
+  display: flex;
+  background-color: lightgray;
+}
+
+.ejercicio5 div img {
+  width: 65px;
+  height: 70px;
+}
+
+.ejercicio5 div {
+  border: 1px dotted black;
+}
+
+.ejercicio6 {  
+  display: flex;
+  background-color: lightgray;
+  gap: 5px;
+}
+
+.ejercicio6 div img {
+  width: 65px;
+  height: 70px;
+  border: 1px dotted black;
+}
+
+.header {
+  width: 600px;
+}
+h1.title{
+  text-align: right;
+}
+
+.ejercicio7 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 616px;
+}
+
+.ejercicio7 div {
+  width: 33%;
+}
+
+.ejercicio7 p {
+    padding: 5px;
+    text-align: justify;
+}
+
+.ejercicio7 div h3 {
+  font-size: 11px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.ejercicio7 img {
+  width: 200px;
+  height: 110px;
+}
+
+.cian {
+  background-color: rgb(139, 197, 185);
+}
+
+.green {
+  background-color: rgb(152, 209, 152);
+}
+
+.blue {
+  background-color: rgb(167, 176, 201);
+}
+
+
